@@ -1,0 +1,966 @@
+import java.util.Scanner;
+
+public class MyProgram
+{
+    public static void main(String[] args)
+    {
+        
+String	an1		=	("	Shrew Opossums	");
+String	an2		=	("	Derby's woolly opossum	");
+String	an3		=	("	Brown-eared woolly opossum	");
+String	an4		=	("	Bare-tailed woolly opossum	");
+String	an5		=	("	Black-shouldered opossum	");
+String	an6		=	("	Chacoan pygmy opossum	");
+String	an7		=	("	Water opossum	");
+String	an8		=	("	Cryptonanus agricolai	");
+String	an9		=	("	Cryptonanus chacoensis	");
+String	an10		=	("	Cryptonanus guahybae	");
+String	an11		=	("	Cryptonanus unduaviensis	");
+String	an12		=	("	Didelphis albiventris	");
+String	an13		=	("	Didelphis aurita	");
+String	an14		=	("	Didelphis imperfecta	");
+String	an15		=	("	Didelphis marsupialis	");
+String	an16		=	("	Didelphis pernigra	");
+String	an17		=	("	North American opossum	");
+String	an18		=	("	Aceramarca gracile opossum (Gracilinanus aceramarcae)	");
+String	an19		=	("	Agile gracile opossum (Gracilinanus agilis)	");
+String	an20		=	("	Emilia's gracile opossum (Gracilinanus emilae)	");
+String	an21		=	("	Brazilian gracile opossum (Gracilinanus microtarsus)	");
+String	an22		=	("	Peruvian opossum (Gracilinanus peruanus)	");
+String	an23		=	("	Patagonian opossum	");
+String	an24		=	("	Big lutrine opossum	");
+String	an25		=	("	Massoia's lutrine opossum	");
+String	an26		=	("	Red mouse opossum	");
+String	an27		=	("	Mexican mouse opossum	");
+String	an28		=	("	Marmosa zeledoni	");
+String	an29		=	("	Robinson's mouse opossum	");
+String	an30		=	("	Guajira mouse opossum	");
+String	an31		=	("	Rufous mouse opossum	");
+String	an32		=	("	Heavy browed mouse opossum or Anderson's	");
+String	an33		=	("	Murine mouse opossum	");
+String	an34		=	("	Tyler's mouse opossum	");
+String	an35		=	("	Tate's woolly mouse opossum	");
+String	an36		=	("	Alston's mouse opossum	");
+String	an37		=	("	lONG-FURRED WOOLLY MOUSE OPOSSUM	");
+String	an38		=	("	White-bellied wooly mouse opossum	");
+String	an39		=	("	Bare-tailed woolly mouse opossum	");
+String	an40		=	("	Delicate slender opossum	");
+String	an41		=	("	Pantepui slender opssum	");
+String	an42		=	("	Pinheiro's sleder opossum	");
+String	an43		=	("	Tschudi's slender opossum	");
+String	an44		=	("	White-bellied slender opossum	");
+String	an45		=	("	Panama slender opossum	");
+String	an46		=	("	Gray slender opossum	");
+String	an47		=	("	Brazilian slender opossum	");
+String	an48		=	("	Brown four-eyed opossum	");
+String	an49		=	("	Sepia short-tailed opossum	");
+String	an50		=	("	Northern three-striped opossum	");
+String	an51		=	("	Arlindo's short-tailed opossum	");
+String	an52		=	("	Northern red-sided opossum	");
+String	an53		=	("	Yellow-sided opossum	");
+String	an54		=	("	Gray short-tailed opossum	");
+String	an55		=	("	Emilia's short-tailed opossum	");
+String	an56		=	("	Gardner's short-tailed opossum	");
+String	an57		=	("	Amazonian red-sided opossum	");
+String	an58		=	("	Handley's short-tailed opossum	");
+String	an59		=	("	Ihering's three-striped opossum	");
+String	an60		=	("	Pygmy short-tailed opossum	");
+String	an61		=	("	Marajó short-tailed opossum 	");
+String	an62		=	("	Osgood's short-tailed opossum	");
+String	an63		=	("	Hooded red-sided opossum	");
+String	an64		=	("	Peruvian short-tailed opossum	");
+String	an65		=	("	Long-nosed short-tailed opossum 	");
+String	an66		=	("	Reig's opossum	");
+String	an67		=	("	Ronald's opossum");
+String	an68		=	("	Chestnut-striped opossum 	");
+String	an69		=	("	Saci short-tailed opossum	");
+String	an70		=	("	Santa Rosa short-tailed opossum	");
+String	an71		=	("	Long-nosed short-tailed opossum	");
+String	an72		=	("	Southern red-sided opossum	");
+String	an73		=	("	Southern three-striped opossum	");
+String	an74		=	("	Touan short-tailed opossum	");
+String	an75		=	("	Red three-striped opossum	");
+String	an76		=	("	One-striped opossum	");
+String	an77		=	("	Voss's short-tailed opossum	");
+String	an78		=	("	Philander andersoni - Anderson's four-eyed opossum	");
+String	an79		=	("	Philander canus - Common four-eyed opossum	");
+String	an80		=	("	Philander deltae - Deltaic four-eyed opossum	");
+String	an81		=	("	Philander mcilhennyi - McIlhenny's four-eyed opossum	");
+String	an82		=	("	Philander melanurus - Dark four-eyed opossum	");
+String	an83		=	("	Philander nigratus - Black four-eyed opossum	");
+String	an84		=	("	Philander opossum - Gray four-eyed opossum	");
+String	an85		=	("	Philander pebas - Pebas four-eyed opossum	");
+String	an86		=	("	Philander quica - Southern four-eyed opossum	");
+String	an87		=	("	Philander vossi - Northern four-eyed opossum	");
+String	an88		=	("	Karimi's fat-tailed mouse opossum	");
+String	an89		=	("	Draf fat-tailed mouse opossum	");
+String	an90		=	("	Tate's fat-tailed mouse opossum	");
+String	an91		=	("	Elegant fat-tailed mouse opossum	");
+String	an92		=	("	White-bellied fat-tailed mouse opossum	");
+String	an93		=	("	Thylamys citellus	");
+String	an94		=	("	Thylamys pulchellus+	");
+String	an95		=	("	Common fat-tailed mouse opossum	");
+String	an96		=	("	Paraguayan fat-tailed mouse opossum	");
+String	an97		=	("	Buff-bellied fat-tailed mouse opossum	");
+String	an98		=	("	Cinderella fat-tailed mouse opossum	");
+String	an99		=	("	Thylamys sponsorius	");
+String	an100		=	("	Gray mouse opossums	");
+String	an101		=	("	Bushy-tailed opossum	");
+String	an102		=	("	Kalinowski's mouse opossum	");
+
+System.out.println(	"	1	"	+	an1	);
+System.out.println(	"	2	"	+	an2	);
+System.out.println(	"	3	"	+	an3	);
+System.out.println(	"	4	"	+	an4	);
+System.out.println(	"	5	"	+	an5	);
+System.out.println(	"	6	"	+	an6	);
+System.out.println(	"	7	"	+	an7	);
+System.out.println(	"	8	"	+	an8	);
+System.out.println(	"	9	"	+	an9	);
+System.out.println(	"	10	"	+	an10	);
+System.out.println(	"	11	"	+	an11	);
+System.out.println(	"	12	"	+	an12	);
+System.out.println(	"	13	"	+	an13	);
+System.out.println(	"	14	"	+	an14	);
+System.out.println(	"	15	"	+	an15	);
+System.out.println(	"	16	"	+	an16	);
+System.out.println(	"	17	"	+	an17	);
+System.out.println(	"	18	"	+	an18	);
+System.out.println(	"	19	"	+	an19	);
+System.out.println(	"	20	"	+	an20	);
+System.out.println(	"	21	"	+	an21	);
+System.out.println(	"	22	"	+	an22	);
+System.out.println(	"	23	"	+	an23	);
+System.out.println(	"	24	"	+	an24	);
+System.out.println(	"	25	"	+	an25	);
+System.out.println(	"	26	"	+	an26	);
+System.out.println(	"	27	"	+	an27	);
+System.out.println(	"	28	"	+	an28	);
+System.out.println(	"	29	"	+	an29	);
+System.out.println(	"	30	"	+	an30	);
+System.out.println(	"	31	"	+	an31	);
+System.out.println(	"	32	"	+	an32	);
+System.out.println(	"	33	"	+	an33	);
+System.out.println(	"	34	"	+	an34	);
+System.out.println(	"	35	"	+	an35	);
+System.out.println(	"	36	"	+	an36	);
+System.out.println(	"	37	"	+	an37	);
+System.out.println(	"	38	"	+	an38	);
+System.out.println(	"	39	"	+	an39	);
+System.out.println(	"	40	"	+	an40	);
+System.out.println(	"	41	"	+	an41	);
+System.out.println(	"	42	"	+	an42	);
+System.out.println(	"	43	"	+	an43	);
+System.out.println(	"	44	"	+	an44	);
+System.out.println(	"	45	"	+	an45	);
+System.out.println(	"	46	"	+	an46	);
+System.out.println(	"	47	"	+	an47	);
+System.out.println(	"	48	"	+	an48	);
+System.out.println(	"	49	"	+	an49	);
+System.out.println(	"	50	"	+	an50	);
+System.out.println(	"	51	"	+	an51	);
+System.out.println(	"	52	"	+	an52	);
+System.out.println(	"	53	"	+	an53	);
+System.out.println(	"	54	"	+	an54	);
+System.out.println(	"	55	"	+	an55	);
+System.out.println(	"	56	"	+	an56	);
+System.out.println(	"	57	"	+	an57	);
+System.out.println(	"	58	"	+	an58	);
+System.out.println(	"	59	"	+	an59	);
+System.out.println(	"	60	"	+	an60	);
+System.out.println(	"	61	"	+	an61	);
+System.out.println(	"	62	"	+	an62	);
+System.out.println(	"	63	"	+	an63	);
+System.out.println(	"	64	"	+	an64	);
+System.out.println(	"	65	"	+	an65	);
+System.out.println(	"	66	"	+	an66	);
+System.out.println(	"	67	"	+	an67	);
+System.out.println(	"	68	"	+	an68	);
+System.out.println(	"	69	"	+	an69	);
+System.out.println(	"	70	"	+	an70	);
+System.out.println(	"	71	"	+	an71	);
+System.out.println(	"	72	"	+	an72	);
+System.out.println(	"	73	"	+	an73	);
+System.out.println(	"	74	"	+	an74	);
+System.out.println(	"	75	"	+	an75	);
+System.out.println(	"	76	"	+	an76	);
+System.out.println(	"	77	"	+	an77	);
+System.out.println(	"	78	"	+	an78	);
+System.out.println(	"	79	"	+	an79	);
+System.out.println(	"	80	"	+	an80	);
+System.out.println(	"	81	"	+	an81	);
+System.out.println(	"	82	"	+	an82	);
+System.out.println(	"	83	"	+	an83	);
+System.out.println(	"	84	"	+	an84	);
+System.out.println(	"	85	"	+	an85	);
+System.out.println(	"	86	"	+	an86	);
+System.out.println(	"	87	"	+	an87	);
+System.out.println(	"	88	"	+	an88	);
+System.out.println(	"	89	"	+	an89	);
+System.out.println(	"	90	"	+	an90	);
+System.out.println(	"	91	"	+	an91	);
+System.out.println(	"	92	"	+	an92	);
+System.out.println(	"	93	"	+	an93	);
+System.out.println(	"	94	"	+	an94	);
+System.out.println(	"	95	"	+	an95	);
+System.out.println(	"	96	"	+	an96	);
+System.out.println(	"	97	"	+	an97	);
+System.out.println(	"	98	"	+	an98	);
+System.out.println(	"	99	"	+	an99	);
+System.out.println(	"	100	"	+	an100	);
+System.out.println(	"	101	"	+	an101	);
+System.out.println(	"	102	"	+	an102	);
+/* add a go back feature, add a restart feature */
+        Scanner keyboard = new Scanner(System.in);
+                System.out.println("Note: To answer, enter the letter of the answer, capital, no undercase.");
+
+        System.out.println("Welcome to The Finder! Where you have to find the opossum of your choice!!!");
+        System.out.println("Are you ready?");
+        System.out.println("	A.	Yes	");
+        System.out.println("	B. 	No	");        
+            Scanner keyboardstart = new Scanner(System.in);
+            String ansstart = keyboardstart.nextLine();        
+            if (ansstart.equals("A"))
+            {
+                System.out.println("First, choose one of the 102 opossums!");
+                System.out.println("Second, BEGIN!");
+        System.out.println("Question 1: Which subfamily does your opossum belong to???");
+        System.out.println("	A.	Caluromyniae	");
+        System.out.println("	B. 	Didelphinae	");
+        System.out.println("	C.	Glironiinae	");
+        System.out.println("	D. 	Hyladelphinae	");
+        System.out.println("	E.	None of the above	");
+        String ans1 = keyboard.nextLine();
+        String finalan = "not-an-opossum opossum";
+        
+        
+        if (ans1.equals("A"))
+        {
+System.out.println("Question 2: Which genus does your opossum belong to???");
+System.out.println("	A.	Caluromys (woolly opossums)	");
+System.out.println("	B. 	Caluromysiops (black-shouldered opossum)	");
+            Scanner keyboard2 = new Scanner(System.in);
+            String ans2 = keyboard2.nextLine();
+
+            if (ans2.equals("A"))
+            {
+
+System.out.println("Question 3: Which species does your opossum belong to???");
+System.out.println("	A.	Derby's woolly opossum	");
+System.out.println("	B. 	Brown-eared woolly opossum	");
+System.out.println("	C.	Bare-tailed woolly opossum	");
+
+            Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+
+if (ans3.equals("A")) 
+{
+    finalan = an2;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else if (ans3.equals("B"))
+{
+    finalan = an3;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else if (ans3.equals("C"))
+{
+    finalan = an4;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else
+{
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+}
+  
+            } else if (ans2.equals("B"))
+            {
+                finalan = an5;
+                System.out.println("Is the opossum you are think about the " + finalan + "?");
+            }
+        } else if (ans1.equals("B"))
+        {
+
+                        System.out.println("Question 2: Which genus does your opossum belong to???");
+
+System.out.println("	A	Chacodelphys (Chacoan pygmy opossum)	");
+System.out.println("	B	Chironectes (water opossum)	");
+System.out.println("	C	Cryptonanus (slender mouse opossums)	");
+System.out.println("	D	Didelphis (large American opossums)	");
+System.out.println("	E	Gracilinanus (gracile opossums)	");
+System.out.println("	F	Lestodelphys (Patagonian opossum)	");
+System.out.println("	G	Lutreolina (lutrine opossums)	");
+System.out.println("	H	Marmosa (mouse opossums)	");
+System.out.println("	I	Marmosops (slender opossums)	");
+System.out.println("	J	Metachirus: (brown four-eyed opossums)	");
+System.out.println("	K	Monodelphis (short-tailed opossums)	");
+System.out.println("	L	Philander (gray and black four-eyed opossums)	");
+System.out.println("	M	Thylamys (fat-tailed mouse opossums)	");
+System.out.println("	N	Tlacuatzin (gray mouse opossums)	");
+
+            Scanner keyboard2 = new Scanner(System.in);
+            String ans2 = keyboard2.nextLine();
+
+if (ans2.equals("A"))
+{
+    finalan = an6;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else if (ans2.equals("B"))
+{
+    finalan = an7;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else if (ans2.equals("C"))
+{
+                System.out.println("Question 3: Which species does your opossum belong to???");
+
+
+
+System.out.println("	A	Cryptonanus agricolai	");
+System.out.println("	B	Cryptonanus chacoensis	");
+System.out.println("	C	Cryptonanus guahybae	");
+System.out.println("	D	Cryptonanus unduaviensis	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+
+if (ans3.equals("A"))
+{
+    finalan = an8;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an9;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an10;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an11;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("D"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Didelphis albiventris	");
+System.out.println("	B	Didelphis aurita	");
+System.out.println("	C	Didelphis imperfecta	");
+System.out.println("	D	Didelphis marsupialis	");
+System.out.println("	E	Didelphis pernigra	");
+System.out.println("	F	North American opossum	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an12;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an13;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an14;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an15;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an16;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an17;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("E"))
+{
+ 
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Aceramarca gracile opossum (Gracilinanus aceramarcae)	");
+System.out.println("	B	Agile gracile opossum (Gracilinanus agilis)	");
+System.out.println("	C	Emilia's gracile opossum (Gracilinanus emilae)	");
+System.out.println("	D	Brazilian gracile opossum (Gracilinanus microtarsus)	");
+System.out.println("	E	Peruvian opossum (Gracilinanus peruanus)	");
+               Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an18;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an19;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an20;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an21;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an22;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("F"))
+{
+    finalan = an23;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+} else if (ans2.equals("G"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Big lutrine opossum	");
+System.out.println("	B	Massoia's lutrine opossum	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an24;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an25;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("H"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Red mouse opossum	");
+System.out.println("	B	Mexican mouse opossum	");
+System.out.println("	C	Marmosa zeledoni	");
+System.out.println("	D	Robinson's mouse opossum	");
+System.out.println("	E	Guajira mouse opossum	");
+System.out.println("	F	Rufous mouse opossum	");
+System.out.println("	G	Heavy browed mouse opossum or Anderson's	");
+System.out.println("	H	Murine mouse opossum	");
+System.out.println("	I	Tyler's mouse opossum	");
+System.out.println("	J	Tate's woolly mouse opossum	");
+System.out.println("	K	Alston's mouse opossum	");
+System.out.println("	L	lONG-FURRED WOOLLY MOUSE OPOSSUM	");
+System.out.println("	M	White-bellied wooly mouse opossum	");
+System.out.println("	N	Bare-tailed woolly mouse opossum	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an26;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an27;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an28;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an29;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an30;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an31;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("G"))
+{
+    finalan = an32;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("H"))
+{
+    finalan = an33;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("I"))
+{
+    finalan = an34;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("J"))
+{
+    finalan = an35;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("K"))
+{
+        finalan = an36;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("L"))
+{
+        finalan = an37;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("M"))
+{
+        finalan = an38;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("N"))
+{
+        finalan = an39;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("I"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Delicate slender opossum	");
+System.out.println("	B	Pantepui slender opssum	");
+System.out.println("	C	Pinheiro's sleder opossum	");
+System.out.println("	D	Tschudi's slender opossum	");
+System.out.println("	E	White-bellied slender opossum	");
+System.out.println("	F	Panama slender opossum	");
+System.out.println("	G	Gray slender opossum	");
+System.out.println("	H	Brazilian slender opossum	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an40;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an41;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an42;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an43;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an44;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an45;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("G"))
+{
+    finalan = an46;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("H"))
+{
+    finalan = an47;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("J"))
+{
+
+finalan = an48;
+System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+} else if (ans2.equals("K"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Sepia short-tailed opossum	");
+System.out.println("	B	Northern three-striped opossum	");
+System.out.println("	C	Arlindo's short-tailed opossum	");
+System.out.println("	D	Northern red-sided opossum	");
+System.out.println("	E	Yellow-sided opossum	");
+System.out.println("	F	Gray short-tailed opossum	");
+System.out.println("	G	Emilia's short-tailed opossum	");
+System.out.println("	H	Gardner's short-tailed opossum	");
+System.out.println("	I	Amazonian red-sided opossum	");
+System.out.println("	J	Handley's short-tailed opossum	");
+System.out.println("	K	Ihering's three-striped opossum	");
+System.out.println("	L	Pygmy short-tailed opossum	");
+System.out.println("	M	Marajó short-tailed opossum	");
+System.out.println("	N	Osgood's short-tailed opossum	");
+System.out.println("	O	Hooded red-sided opossum	");
+System.out.println("	P	Peruvian short-tailed opossum	");
+System.out.println("	Q	Long-nosed short-tailed opossum	");
+System.out.println("	R	Reig's opossum	");
+System.out.println("	S	Ronald's opossum	");
+System.out.println("	T	Chestnut-striped opossum 	");
+System.out.println("	U	Saci short-tailed opossum 	");
+System.out.println("	V	Santa Rosa short-tailed opossum 	");
+System.out.println("	W	Long-nosed short-tailed opossum 	");
+System.out.println("	X	Southern red-sided opossum 	");
+System.out.println("	Y	Southern three-striped opossum 	");
+System.out.println("	Z	Touan short-tailed opossum 	");
+System.out.println("	A1	Red three-striped opossum 	");
+System.out.println("	B1	One-striped opossum 	");
+System.out.println("	C1	Voss's short-tailed opossum	");
+
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+
+if (ans3.equals("A"))
+{
+    finalan = an49;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an50;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an51;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an52;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an53;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an54;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("G"))
+{
+    finalan = an55;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("H"))
+{
+    finalan = an56;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("I"))
+{
+    finalan = an57;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("J"))
+{
+    finalan = an58;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("K"))
+{
+        finalan = an59;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("L"))
+{
+        finalan = an60;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("M"))
+{
+        finalan = an61;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("N"))
+{
+        finalan = an62;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("O"))
+{
+        finalan = an63;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("P"))
+{
+        finalan = an64;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("Q"))
+{
+        finalan = an65;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("R"))
+{
+        finalan = an66;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("S"))
+{
+        finalan = an67;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("T"))
+{
+        finalan = an68;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("U"))
+{
+        finalan = an69;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("V"))
+{
+        finalan = an70;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("W"))
+{
+        finalan = an71;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("X"))
+{
+        finalan = an72;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("Y"))
+{
+        finalan = an73;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("Z"))
+{
+        finalan = an74;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("A1"))
+{
+        finalan = an75;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B1"))
+{
+        finalan = an76;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C1"))
+{
+        finalan = an77;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("L"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Philander andersoni - Anderson's four-eyed opossum	");
+System.out.println("	B	Philander canus - Common four-eyed opossum	");
+System.out.println("	C	Philander deltae - Deltaic four-eyed opossum	");
+System.out.println("	D	Philander mcilhennyi - McIlhenny's four-eyed opossum	");
+System.out.println("	E	Philander melanurus - Dark four-eyed opossum	");
+System.out.println("	F	Philander nigratus - Black four-eyed opossum	");
+System.out.println("	G	Philander opossum - Gray four-eyed opossum	");
+System.out.println("	H	Philander pebas - Pebas four-eyed opossum	");
+System.out.println("	I	Philander quica - Southern four-eyed opossum	");
+System.out.println("	J	Philander vossi - Northern four-eyed opossum	");
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an78;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an79;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an80;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an81;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an82;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an83;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("G"))
+{
+    finalan = an84;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("H"))
+{
+    finalan = an85;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("I"))
+{
+    finalan = an86;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("J"))
+{
+    finalan = an87;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("M"))
+{
+
+            System.out.println("Question 3: Which species does your opossum belong to???");
+
+System.out.println("	A	Karimi's fat-tailed mouse opossum	");
+System.out.println("	B	Draf fat-tailed mouse opossum	");
+System.out.println("	C	Tate's fat-tailed mouse opossum	");
+System.out.println("	D	Elegant fat-tailed mouse opossum	");
+System.out.println("	E	White-bellied fat-tailed mouse opossum	");
+System.out.println("	F	Thylamys citellus	");
+System.out.println("	G	Thylamys pulchellus+	");
+System.out.println("	H	Common fat-tailed mouse opossum	");
+System.out.println("	I	 Paraguayan fat-tailed mouse opossum	");
+System.out.println("	J	Buff-bellied fat-tailed mouse opossum	");
+System.out.println("	K	Cinderella fat-tailed mouse opossum	");
+System.out.println("	L	Thylamys sponsorius	");
+
+                Scanner keyboard3 = new Scanner(System.in);
+            String ans3 = keyboard3.nextLine();
+if (ans3.equals("A"))
+{
+    finalan = an88;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("B"))
+{
+    finalan = an89;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("C"))
+{
+    finalan = an90;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("D"))
+{
+    finalan = an91;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("E"))
+{
+    finalan = an92;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("F"))
+{
+    finalan = an93;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("G"))
+{
+    finalan = an94;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("H"))
+{
+    finalan = an95;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("I"))
+{
+    finalan = an96;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("J"))
+{
+    finalan = an97;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("K"))
+{
+    finalan = an98;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}else if (ans3.equals("L"))
+{
+    finalan = an99;
+        System.out.println("Is the opossum you are think about the " + finalan + "?");
+
+}
+
+} else if (ans2.equals("N"))
+{
+    finalan = an100;
+    System.out.println("Is the opossum you are think about the " + finalan + "?");
+}
+
+
+        } else if (ans1.equals("C"))
+        {
+            finalan = an101;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+        } else if (ans1.equals("D"))
+        {
+            finalan = an102;
+            System.out.println("Is the opossum you are think about the " + finalan + "?");
+        } else System.out.println("Is the opossum you are think about the " + finalan + "?");
+            } else if (ansstart.equals("B"))
+            {
+                System.out.println("Ok macho man...");
+            }
+    }
+}
